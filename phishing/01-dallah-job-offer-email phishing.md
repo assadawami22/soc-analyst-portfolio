@@ -1,4 +1,5 @@
 # Recruitment Phishing Impersonating Dallah Driving School
+Investigation by me; write-up drafted with AI assistance.
 
 **Date received:** 2026-11-08
 **Date analyzed:** 2026-11-16
