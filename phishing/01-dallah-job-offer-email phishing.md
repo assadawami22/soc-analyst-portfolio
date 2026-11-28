@@ -38,7 +38,7 @@ played on job seekers' emotions to make them submit their personal data on a fak
 |---|---|
 | SPF | pass |
 | DKIM | pass |
-| DMARC | pass (p=REJECT) |
+| DMARC | pass  |
 
 All checks passed because the attacker registered their own domain and configured it
 correctly. Authentication verifies the sender's **identity**, not their **intent**.
