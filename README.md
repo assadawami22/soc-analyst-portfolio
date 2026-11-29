@@ -44,4 +44,4 @@ soc-analyst-portfolio/
 
 ## Connect
 
-[LinkedIn]([YOUR-LINKEDIN-URL](https://www.linkedin.com/in/asaad-al-awami-083610180/))
+[LinkedIn](https://www.linkedin.com/in/asaad-al-awami-083610180/)
