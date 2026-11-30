@@ -13,7 +13,7 @@ Holder of the **Google Cybersecurity Professional Certificate**.
 |---|---|---|---|
 | 1 | [Recruitment Phishing Impersonating a Saudi Driving School](phishing/01-dallah-job-offer-email-phishing.md) | Real email | Phishing |
 | 2 | [LetsDefend SOC127 — SQL Injection Detected](labs/letsdefend/01-soc127-sql-injection.md) | Simulated lab | Web Attack |
-
+| 3 | [Splunk Log Investigation — Windows Logons & Web Server Attacks](labs/splunk/01-splunk-log-investigation.md) | Synthetic dataset |SIEM / Log Analysis |
 ## Skills
 
 - **Phishing analysis:** email headers, SPF / DKIM / DMARC, link and redirect analysis
