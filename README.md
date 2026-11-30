@@ -24,7 +24,7 @@ Holder of the **Google Cybersecurity Professional Certificate**.
 
 ## Tools
 
-VirusTotal · urlscan.io · AbuseIPDB · LetsDefend · Splunk (learning) · CyberChef
+VirusTotal · urlscan.io · AbuseIPDB · LetsDefend · Splunk  · CyberChef
 
 ## Repository Structure
 
